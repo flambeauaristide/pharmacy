@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <title>Login page</title>
+
+    <!-- Link for css file -->
+    <link rel="stylesheet" type="text/css" href="login.css" />
+    <!-- Link for css file -->
+
+    <!-- Library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Library -->
+
+    <!-- Google font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Andika&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google font -->
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="image/logo.png" />
+      </a>
+
+      <!-- Navbar -->
+      <nav class="headbar">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="doc.html">Doctors</a>
+        <a href="med.html">Medicine</a>
+        <a href="service.html">Service</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <!-- Navbar -->
+
+      <div class="menubtn">
+        <button>Helpline</button>
+      </div>
+    </header>
+    <!-- Header -->
+
+    <!-- Form -->
+    <div class="container" id="container">
+      <!-- Sign up -->
+      <div class="form sign-up-container">
+        <form action="#">
+          <h1>Create An Account</h1>
+
+          <!-- Icons -->
+          <div class="social-container">
+            <a href="#" class="social">
+              <i class="fa fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social">
+              <i class="fa fa-google-plus" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social">
+              <i class="fa fa-linkedin" aria-hidden="true"></i>
+            </a>
+          </div>
+          <!-- Icons -->
+
+          <span>or your email for registration</span>
+
+          <!-- Input-field -->
+          <div class="input-field">
+            <i class="fa fa-user"></i>
+            <input type="text" placeholder="Username" />
+          </div>
+
+          <div class="input-field">
+            <i class="fa fa-envelope"></i>
+            <input type="email" placeholder="Email" />
+          </div>
+
+          <div class="input-field">
+            <i class="fa fa-lock"></i>
+            <input type="password" placeholder="Password" />
+          </div>
+          <!-- Input-field -->
+
+          <button>Sign Up</button>
+        </form>
+      </div>
+      <!-- Sign up -->
+
+      <!-- Sign in -->
+      <div class="form sign-in-container">
+        <form action="#">
+          <h1>Login</h1>
+
+          <!-- Icons -->
+          <div class="social-container">
+            <a href="#" class="social">
+              <i class="fa fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social">
+              <i class="fa fa-google-plus" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social">
+              <i class="fa fa-linkedin" aria-hidden="true"></i>
+            </a>
+          </div>
+          <!-- Icons -->
+
+          <span>or your account</span>
+
+          <!-- Input-field -->
+          <div class="input-field">
+            <i class="fa fa-user"></i>
+            <input type="text" placeholder="Username" />
+          </div>
+
+          <div class="input-field">
+            <i class="fa fa-lock"></i>
+            <input type="password" placeholder="Password" />
+          </div>
+          <!-- Input-field -->
+
+          <a href="#">Forgot your password</a>
+          <button>Sign In</button>
+        </form>
+      </div>
+      <!-- Sign in -->
+
+      <!-- Overlay -->
+      <div class="overlay-container">
+        <div class="overlay">
+          <div class="overlay-panel overlay-left">
+            <h1>Welcome Back!</h1>
+            <p>
+              To keep connected with us please login with your personal info
+            </p>
+            <img
+              src="image/s1.png"
+              style="height: 15rem; width: 20rem; padding-top: 5%"
+            />
+            <button class="btn" id="signIn">Sign in</button>
+          </div>
+
+          <div class="overlay-panel overlay-right">
+            <h1>Hello User!</h1>
+            <p>Enter your personal details and start your journey with us</p>
+            <img src="image/s3.png" style="height: 15rem; width: 20rem" />
+            <button class="btn" id="signUp">Sign up</button>
+          </div>
+        </div>
+      </div>
+      <!-- Overlay -->
+    </div>
+    <!-- Form -->
+
+    <script>
+      const signUpButton = document.getElementById("signUp");
+      const signInButton = document.getElementById("signIn");
+      const container = document.getElementById("container");
+
+      signUpButton.addEventListener("click", () => {
+        container.classList.add("right-panel-active");
+      });
+
+      signInButton.addEventListener("click", () => {
+        container.classList.remove("right-panel-active");
+      });
+    </script>
+  </body>
+</html>
